@@ -40,7 +40,7 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Samanyu-Thakur1703&theme=react-dark&hide_border=true) [web:38]
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Samanyu-Thakur1703&theme=react-dark&hide_border=true) 
 
 </div>
 
@@ -48,7 +48,7 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 
 <div align="center">
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Samanyu-Thakur1703&theme=radical&no-frame=true&no-bg=true) [web:38]
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Samanyu-Thakur1703&theme=radical&no-frame=true&no-bg=true) 
 
 </div>
 
@@ -79,11 +79,6 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 **⚡ Always learning, building, and shipping code!**  
 *Thanks for visiting! 🚀*
 
-![Snake Animation](https://github.com/Samanyu-Thakur1703/Samanyu-Thakur1703/blob/output/github-contribution-grid-snake-dark.svg) [web:25]
-
 </div>
 
 ---
-
-**Replace `YOURUSERNAME` with your actual GitHub username everywhere!**  
-**Update project names/repos, profile pic URL, and links with your details.** [web:17][web:16]
