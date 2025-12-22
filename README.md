@@ -4,7 +4,7 @@
 
 CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chandigarh, India [memory:39]
 
-![Your neo-funk coder vibe](https://your-github-profile-pic-url) [memory:1]
+![Your neo-funk coder vibe]([https://your-github-profile-pic-url](https://avatars.githubusercontent.com/u/250110004?s=400&u=5a3bc620e146438d2d220a49f5f245dc8270f4c2&v=4)) [memory:1]
 
 </div>
 
