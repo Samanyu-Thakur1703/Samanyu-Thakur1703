@@ -19,7 +19,7 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 
 ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Samanyu-Thakur1703&show_icons=true&theme=radical&hide_border=true) 
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Samanyu-Thakur1703&layout=compact&theme=radical&hide_border=true) [web:38]
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Samanyu-Thakur1703&layout=compact&theme=radical&hide_border=true) 
 
 </div>
 
