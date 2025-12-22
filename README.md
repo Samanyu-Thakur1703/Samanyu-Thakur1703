@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hi there, I'm [YourUsername]! 👋
+# Hi there, I'm [Samanyu-Thakur1703]! 👋
 
-CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chandigarh, India [memory:39]
-
-![Your neo-funk coder vibe]([https://your-github-profile-pic-url](https://avatars.githubusercontent.com/u/250110004?s=400&u=5a3bc620e146438d2d220a49f5f245dc8270f4c2&v=4)) [memory:1]
+CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chandigarh, India 
 
 </div>
 
@@ -13,15 +11,15 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 - 🎓 Passionate about **AI/ML**, **Web Development**, and **Competitive Programming**
 - 💻 Tech Stack: **Python**, **JavaScript**, **HTML/CSS/Bootstrap**, **Flutter**, **Firebase**, **Supabase** 
 - 🎯 Currently working on **raag classification models** and **rural telemedicine apps** 
-- ⚡ Fun fact: Late-night coder &  gamer [user-information]
+- ⚡ Fun fact: Late-night coder &  gamer 
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=radical&hide_border=true) [web:38]
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Samanyu-Thakur1703&show_icons=true&theme=radical&hide_border=true) 
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=radical&hide_border=true) [web:38]
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Samanyu-Thakur1703&layout=compact&theme=radical&hide_border=true) [web:38]
 
 </div>
 
@@ -37,26 +35,12 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 
 </div>
 
-## 🔥 Featured Projects
-
-<div align="center">
-
-[![Rural Telemedicine](https://github-readme-stats.vercel.app/api/pin/?username=YOURUSERNAME&repo=rural-telemedicine&theme=radical)](https://github.com/YOURUSERNAME/rural-telemedicine)  
-**Rural Telemedicine App** - Multilingual healthcare app with AI symptom checker, offline records [memory:8]
-
-[![Raag Classifier](https://github-readme-stats.vercel.app/api/pin/?username=YOURUSERNAME&repo=raag-model&theme=radical)](https://github.com/YOURUSERNAME/raag-model)  
-**Raag Classification Model** - Indian classical music recognition with Python/ML [memory:3]
-
-[![Web Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=YOURUSERNAME&repo=portfolio&theme=radical)](https://github.com/YOURUSERNAME/portfolio)  
-**Personal Portfolio** - Responsive HTML/CSS/JS showcase [memory:2]
-
-</div>
 
 ## 📈 Activity Graph
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOURUSERNAME&theme=react-dark&hide_border=true) [web:38]
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Samanyu-Thakur1703&theme=react-dark&hide_border=true) [web:38]
 
 </div>
 
@@ -64,7 +48,7 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 
 <div align="center">
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=YOURUSERNAME&theme=radical&no-frame=true&no-bg=true) [web:38]
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Samanyu-Thakur1703&theme=radical&no-frame=true&no-bg=true) [web:38]
 
 </div>
 
@@ -72,11 +56,11 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/samanyu-thakur-76622b386/))
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=react&logoColor=white)](https://yourportfolio.com)
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samanyu2960.beai25@chitkara.edu.in)
 
 </div>
 
@@ -84,7 +68,7 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 
 <div align="center">
 
-<img src="https://profile-counter.glitch.me/YOURUSERNAME/count.svg" /> [web:25]
+<img src="https://profile-counter.glitch.me/https://www.linkedin.com/in/samanyu-thakur-76622b386//count.svg" /> 
 
 </div>
 
@@ -95,7 +79,7 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 **⚡ Always learning, building, and shipping code!**  
 *Thanks for visiting! 🚀*
 
-![Snake Animation](https://github.com/YOURUSERNAME/YOURUSERNAME/blob/output/github-contribution-grid-snake-dark.svg) [web:25]
+![Snake Animation](https://github.com/Samanyu-Thakur1703/Samanyu-Thakur1703/blob/output/github-contribution-grid-snake-dark.svg) [web:25]
 
 </div>
 
