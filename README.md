@@ -11,9 +11,9 @@ CSE 1st Year @ Chitkara University | Building AI/ML & Full-Stack Web Apps | Chan
 ## 🚀 About Me
 
 - 🎓 Passionate about **AI/ML**, **Web Development**, and **Competitive Programming**
-- 💻 Tech Stack: **Python**, **JavaScript**, **HTML/CSS/Bootstrap**, **Flutter**, **Firebase**, **Supabase** [memory:2][memory:7]
-- 🎯 Currently working on **raag classification models** and **rural telemedicine apps** [memory:3][memory:8]
-- ⚡ Fun fact: Late-night coder & Valorant gamer on HP Omen 16 (RTX 4070) [user-information]
+- 💻 Tech Stack: **Python**, **JavaScript**, **HTML/CSS/Bootstrap**, **Flutter**, **Firebase**, **Supabase** 
+- 🎯 Currently working on **raag classification models** and **rural telemedicine apps** 
+- ⚡ Fun fact: Late-night coder &  gamer [user-information]
 
 ## 📊 GitHub Stats
 
