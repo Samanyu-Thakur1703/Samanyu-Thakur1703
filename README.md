@@ -43,8 +43,8 @@
 ```typescript
 const samanyu = {
   name        : "Samanyu Thakur",
-  education   : "CSE 1st Year @ Chitkara University, Chandigarh 🎓",
-  focus       : ["AI / ML", "Full-Stack Web", "Competitive Programming"],
+  education   : "CSE 2nd Year @ Chitkara University, Chandigarh 🎓",
+  focus       : ["AI / ML", "Full-Stack Web", "Competitive Programming", "Game-Dev", "Unreal-Engine"],
   building    : ["Judiciary Systems", "Object Detection", "Deep Learning"],
   stack       : ["Python", "JavaScript", "React", "Next.js", "Flutter", "Firebase"],
   funFact     : "My code compiles on the first try... sometimes 🤞",
