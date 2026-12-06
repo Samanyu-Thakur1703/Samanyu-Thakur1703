@@ -49,5 +49,3 @@
 </div>
 
 <p align="center"><sub>Samanyu Thakur</sub></p>
-
-<p align="center"><sub>Samanyu Thakur · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=samanyu-thakur1703">GitSkins</a></sub></p>
